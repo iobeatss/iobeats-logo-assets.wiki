@@ -1,7 +1,7 @@
 # 🎨 IO Beats — Logo & Brand Assets Wiki
 
-Welcome to the **IO Beats Logo & Brand Assets Wiki**.  
-This wiki centralizes all documentation about **logos, brand guidelines, banners, stickers, and design usage** for the IO Beats ecosystem.
+Welcome to the **iO Beats Logo & Brand Assets Wiki**.  
+This wiki centralizes all documentation about **logos, brand guidelines, banners, stickers, and design usage** for the iO Beats ecosystem.
 
 ---
 
