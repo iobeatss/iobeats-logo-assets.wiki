@@ -6,11 +6,11 @@ This wiki centralizes all documentation about **logos, brand guidelines, banners
 ---
 
 ## 📑 Sections
-- [Logos & Icons](./Logos-and-Icons)
-- [Color Palette](./Color-Palette)
-- [Banners & Headers](./Banners-and-Headers)
-- [Stickers & Community Packs](./Stickers)
-- [Brand Guidelines](./Brand-Guidelines)
+- [🎨 Logos & Icons](./Logos-and-Icons)
+- [🌈 Color Palette](./Color-Palette)
+- [🖼️ Banners & Headers](./Banners-and-Headers)
+- [🎭 Stickers & Community Packs](./Stickers-&-Community-Packs)
+- [📘 Brand Guidelines](./Brand-Guidelines)
 
 
 
