@@ -1,3 +1,3 @@
 ---
 
-✍️ Maintained by the IO Beats Design Team
+✍️ Maintained by the iO Beats Design Team
